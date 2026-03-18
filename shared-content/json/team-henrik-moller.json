@@ -1,0 +1,17 @@
+{
+  "id": "9",
+  "name": "Henrik Møller",
+  "position": "Montør",
+  "bio": "Henrik arbejder med montage af kanalsystemer og ventilationsenheder. Han har over 10 års erfaring og leverer altid kvalitetsarbejde. Han er kendt for sin præcision og evne til at løse komplekse installationsudfordringer.",
+  "image": null,
+  "email": "hm@deber.dk",
+  "phone": "+45 75 82 15 44",
+  "experience": "10+ år",
+  "education": "VVS-montør, Erhvervsskole",
+  "expertise": ["Montage", "Kanalsystemer", "Installation", "Svejsning"],
+  "certifications": ["Svejsecertificering", "Arbejde på højde"],
+  "specialties": ["Komplekse kanalføringer", "Rustfrit stål"],
+  "isLeader": false,
+  "department": "Installation",
+  "order": 6
+}

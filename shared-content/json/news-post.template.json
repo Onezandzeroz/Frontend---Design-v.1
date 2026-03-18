@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "template": "news-post",
+  "description": "Template for news/blog posts (Seneste nyt) for Deber Ventilation website",
+  "structure": {
+    "id": "string or number - Unique identifier",
+    "title": "string - The main heading of the news post",
+    "slug": "string - URL-friendly identifier (e.g., 'ny-ventilationsteknologi')",
+    "excerpt": "string - Brief summary for preview cards (max 150 characters)",
+    "content": "string - Full news content in HTML or Markdown",
+    "image": "string - URL to featured image (optional)",
+    "publishedTime": "string - ISO 8601 date format (e.g., '2025-01-15T10:00:00Z')",
+    "author": "string - Author name (default: 'Deber Ventilation')",
+    "tags": "array of strings - Categories/topics",
+    "featured": "boolean - Whether this is a featured post"
+  },
+  "example": {
+    "id": "1",
+    "title": "Ny ventilationsteknologi introduceret",
+    "slug": "ny-ventilationsteknologi-introduceret",
+    "excerpt": "Vi introducerer den nyeste ventilationsteknologi på det danske marked.",
+    "content": "<p>Deber Ventilation er stolte af at introducere...</p>",
+    "image": "/api/attachments/example-image.png",
+    "publishedTime": "2025-01-15T10:00:00Z",
+    "author": "Deber Ventilation",
+    "tags": ["teknologi", "innovation"],
+    "featured": true
+  }
+}

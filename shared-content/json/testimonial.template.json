@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "template": "testimonial",
+  "description": "Template for customer testimonials (Hvad vores kunder siger) for Deber Ventilation website",
+  "structure": {
+    "id": "string or number - Unique identifier",
+    "name": "string - Customer name or company name",
+    "company": "string - Company/organization name",
+    "content": "string - The testimonial text (Danish)",
+    "rating": "number - Rating from 1-5 stars",
+    "year": "string - Year of the testimonial",
+    "industry": "string - Industry sector (optional)",
+    "image": "string - URL to customer/company logo (optional)",
+    "featured": "boolean - Whether this is a featured testimonial",
+    "order": "number - Display order (optional)"
+  },
+  "example": {
+    "id": "1",
+    "name": "Hotel Haraldskær",
+    "company": "Hotel & Erhverv",
+    "content": "Deber Ventilation har leveret en professionel løsning der perfekt imødekommer vores komplekse ventilationsbehov på hotellet.",
+    "rating": 5,
+    "year": "2023",
+    "industry": "Hotel & Hospitality",
+    "image": "/api/attachments/hotel-logo.png",
+    "featured": true,
+    "order": 1
+  }
+}

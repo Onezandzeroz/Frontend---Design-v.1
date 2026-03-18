@@ -1,0 +1,23 @@
+{
+  "id": "2",
+  "title": "Industriventilation DEME Offshore",
+  "slug": "industriventilation-deme-offshore",
+  "description": "Specialiseret industriventilation til offshore facilitet med strenge krav til sikkerhed og pålidelighed.",
+  "content": "<h2>Projektoversigt</h2><p>DEME Offshore krævede en robust ventilationsløsning til deres facilitet med fokus på sikkerhed og driftssikkerhed.</p><h2>Udfordring</h2><p>At levere pålidelig ventilation under vanskelige forhold med strenge sikkerhedskrav.</p><h2>Løsning</h2><p>Industrielt ventilationsanlæg med overvågning og alarmering.</p>",
+  "category": "Industri",
+  "client": "DEME Offshore",
+  "location": "Fredericia",
+  "year": "2024",
+  "totalentreprenor": "DEME Group",
+  "projektering": "Deber Ventilation",
+  "anlaeg": "ATEX-certificerede ventilationsanlæg med eksplosionsbeskyttelse",
+  "challenge": "Specialiseret industriventilation med strenge sikkerhedskrav til offshore facilitet. Installation skulle foregå under fortsat drift med minimale afbrydelser.",
+  "solution": "Robust ventilationssystem med eksplosionsbeskyttelse og ATEX-certificerede løsninger. Implementeret overvågningssystem med realtidsalarmering for kritiske parametre.",
+  "result": "Sikker og effektiv drift i krævende miljø. Systemet overholder alle offshore sikkerhedsstandarder og sikrer optimalt arbejdsmiljø.",
+  "image": "/api/attachments/deme-offshore.png",
+  "images": [],
+  "technologies": ["Procesventilation", "Sikkerhedssystemer", "ATEX", "Overvågning", "Alarmering"],
+  "testimonial": "Deber Ventilation har leveret en løsning der lever op til vores strenge sikkerhedskrav og sikrer pålidelig drift.",
+  "featured": true,
+  "order": 2
+}

@@ -1,0 +1,17 @@
+{
+  "id": "3",
+  "name": "Peter Sørensen",
+  "position": "Teknisk Chef",
+  "bio": "Peter leder vores tekniske team og sikrer at alle projekter udføres til højeste standard. Han har omfattende erfaring med både design og implementering af komplekse ventilationssystemer.",
+  "image": "/api/attachments/peter-sorensen.png",
+  "email": "ps@deber.dk",
+  "phone": "+45 75 82 15 44",
+  "experience": "20+ år",
+  "education": "Maskiningeniør, Aarhus Universitet",
+  "expertise": ["Teknisk ledelse", "Projektering", "Kvalitetssikring", "Beregning"],
+  "certifications": ["Autoriseret installatør", "ATEX certificering"],
+  "specialties": ["Industriventilation", "Procesventilation", "Brandsikring"],
+  "isLeader": true,
+  "department": "Ledelse",
+  "order": 3
+}

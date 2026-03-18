@@ -1,0 +1,17 @@
+{
+  "id": "1",
+  "name": "Jens Hansen",
+  "position": "Direktør",
+  "bio": "Jens har over 25 års erfaring i ventilationsbranchen og har været med til at bygge Deber Ventilation op til den virksomhed, den er i dag. Han er kendt for sin dybdegående viden om ventilationssystemer og sit engagement i at levere kvalitetsløsninger til kunderne.",
+  "image": "/api/attachments/jens-hansen.png",
+  "email": "jh@deber.dk",
+  "phone": "+45 75 82 15 44",
+  "experience": "25+ år",
+  "education": "Ingeniør i ventilationsteknik, DTU",
+  "expertise": ["Ledelse", "Strategisk planlægning", "Kunderelationer", "Forretningsudvikling"],
+  "certifications": ["Autoriseret ventilationsinstallatør", "Projektledelse"],
+  "specialties": ["Store erhvervsprojekter", "Energioptimering"],
+  "isLeader": true,
+  "department": "Ledelse",
+  "order": 1
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2",
+  "name": "Mette Nielsen",
+  "position": "Økonomichef",
+  "bio": "Mette står for den daglige drift og økonomi i virksomheden og sikrer at vi kan levere kvalitet til vores kunder. Med sin baggrund i økonomistyring har hun implementeret effektive processer der sikrer virksomhedens stabilitet og vækst.",
+  "image": "/api/attachments/mette-nielsen.png",
+  "email": "mn@deber.dk",
+  "phone": "+45 75 82 15 44",
+  "experience": "15+ år",
+  "education": "Cand.merc. i Økonomistyring, SDU",
+  "expertise": ["Økonomistyring", "Budgetlægning", "Administration", "HR"],
+  "certifications": ["Registreret revisor"],
+  "specialties": ["Økonomisk planlægning", "Virksomhedsdrift"],
+  "isLeader": true,
+  "department": "Ledelse",
+  "order": 2
+}

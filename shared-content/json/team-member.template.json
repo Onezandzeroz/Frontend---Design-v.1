@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "template": "team-member",
+  "description": "Template for team members (Vores Team / Ledelsen / Specialister) for Deber Ventilation website. Based on DebWeb implementation.",
+  "structure": {
+    "name": "string - Full name (required)",
+    "position": "string - Job title/position (required)",
+    "department": "select - Ledelse, Teknisk Afdeling, Projekt, Service, Installation, Administration, Lager (optional)",
+    "email": "string - Email address (optional)",
+    "phone": "string - Phone number (optional)",
+    "experience": "string - Years of experience (e.g., '20+ år') (optional)",
+    "education": "string - Education/background (optional)",
+    "bio": "textarea - Short biography (optional)",
+    "image": "string - URL to portrait photo (optional)",
+    "expertise": "array of strings - Expertise areas for leadership (Komma-separeret) (optional)",
+    "certifications": "array of strings - Professional certifications (Komma-separeret) (optional)",
+    "specialties": "array of strings - Specialty areas (Komma-separeret) (optional)",
+    "isLeader": "boolean - Whether this person is in leadership (optional)",
+    "order": "number - Display order (optional)"
+  },
+  "example": {
+    "name": "Tom Gram Pedersen",
+    "position": "Adm. Direktør",
+    "department": "Ledelse",
+    "email": "tgp@deberventilation.dk",
+    "phone": "+45 2334 0372",
+    "experience": "20+ år",
+    "education": "Ejer og adm. direktør siden 2004",
+    "bio": "Tom Gram Pedersen er administrerende direktør og medejer af Deber Ventilation. Han overtog virksomheden i 2004 fra sin far Henry Pedersen, en af grundlæggerne af Deber Ventilation. Tom har været med til at udvikle virksomheden til en moderne ventilationsvirksomhed med fokus på kvalitet og service.",
+    "image": "/api/attachments/tom-gram-pedersen.png",
+    "expertise": ["Ledelse", "Forretningsudvikling", "Kunderelationer", "Strategisk planlægning"],
+    "certifications": ["Direktør"],
+    "specialties": ["Strategisk ledelse", "Forretningsudvikling"],
+    "isLeader": true,
+    "order": 1
+  }
+}
